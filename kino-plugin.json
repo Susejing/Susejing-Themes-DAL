@@ -1,1 +1,968 @@
-{"id":"susejing-themes-dal","name":"Susejing DAL & Majikoi","version":"1.0.0","apiVersion":26,"entry":"plugin.js","description":"Temas Date A Live (Kurumi, Miku) y Majikoi con fondos y colores por espíritu.","author":"Susejing","homepage":"https://github.com/Susejing","hosts":[],"categories":["themes"],"appThemes":[{"id":"kurumi-gothic","name":{"es":"Kurumi Gótica","en":"Kurumi Gothic"},"colors":{"accent":"#E11D48","onAccent":"#1A0508","background":"#0A0406","surface":"#160A0E","surfaceHigh":"#241218","railPanel":"#0C0608","textPrimary":"#FFE8EC","textSecondary":"#C49AA0","focus":"#FB7185","onFocus":"#1A0508","outline":"#4A1520","border":"#6B1F30"},"background":{"image":{"asset":"kurumi-gothic","fit":"cover","dim":0.4}},"shape":{"cardRadius":14,"buttonRadius":16,"heroRadius":18},"style":{"gloss":0.45},"layout":{"hero":"framed","rail":"floating"},"logo":{"mark":{"size":[28,28],"paths":[{"d":"M14 3 A11 11 0 1 1 13.9 3 Z","fill":"accent"},{"d":"M14 10 L16 14 L20 14 L17 17 L18 21 L14 19 L10 21 L11 17 L8 14 L12 14 Z","fill":"onAccent"}]}},"surfaces":{"button":{"fill":{"type":"gradient","colors":["#E11D48","#9F1239"],"angle":165},"stroke":{"width":1,"color":"#FB7185"}},"navActive":{"fill":{"type":"solid","color":"#1C0A10"},"glow":{"color":"#E11D48","radius":14,"alpha":0.5}},"card":{"glow":{"color":"#BE123C","radius":10,"alpha":0.25}},"progress":{"fill":{"type":"gradient","colors":["#FB7185","#9F1239"],"angle":0}}},"assets":[{"id":"kurumi-gothic","path":"kurumi-gothic.webp","sha256":"1ff63c9abbbcac0a4c22bb1241d0ecc8837ca22b39902f078f8b0f60ff711746","bytes":120046}],"adjustable":{"colors.accent":{"swatches":["#E11D48","#EAB308","#A78BFA","#F472B6"]},"background":true}},{"id":"kurumi-clocks","name":{"es":"Kurumi Relojes","en":"Kurumi Clocks"},"colors":{"accent":"#EAB308","onAccent":"#1A1400","background":"#0A0604","surface":"#16100C","surfaceHigh":"#241810","railPanel":"#0C0806","textPrimary":"#FFF8E8","textSecondary":"#C4B08A","focus":"#FDE047","onFocus":"#1A1400","outline":"#4A3010","border":"#6B4518"},"background":{"image":{"asset":"kurumi-clocks","fit":"cover","dim":0.42}},"shape":{"cardRadius":12,"buttonRadius":14,"heroRadius":16},"style":{"gloss":0.5},"layout":{"hero":"framed","rail":"floating"},"logo":{"mark":{"size":[28,28],"paths":[{"d":"M14 2 A12 12 0 1 1 13.9 2 Z","fill":"accent"},{"d":"M14 6 L15 14 L22 14 L14 22 L13 14 L6 14 Z","fill":"onAccent"}]}},"surfaces":{"button":{"fill":{"type":"gradient","colors":["#EAB308","#B45309"],"angle":160},"stroke":{"width":1,"color":"#FDE047"}},"navActive":{"fill":{"type":"solid","color":"#1C1408"},"glow":{"color":"#EAB308","radius":12,"alpha":0.45}},"card":{"glow":{"color":"#DC2626","radius":10,"alpha":0.2}},"progress":{"fill":{"type":"gradient","colors":["#FDE047","#B45309"],"angle":0}}},"assets":[{"id":"kurumi-clocks","path":"kurumi-clocks.webp","sha256":"b5ecd8e188bcfee47367ca3d82a6b129f55cd3fbf50e9b4bff4d3058160e529b","bytes":227656}],"adjustable":{"colors.accent":{"swatches":["#EAB308","#E11D48","#F472B6","#A78BFA"]},"background":true}},{"id":"kurumi-city","name":{"es":"Kurumi Ciudad Roja","en":"Kurumi Red City"},"colors":{"accent":"#F43F5E","onAccent":"#1A0508","background":"#080204","surface":"#14080A","surfaceHigh":"#201014","railPanel":"#0A0406","textPrimary":"#FFE4E8","textSecondary":"#C49098","focus":"#FB7185","onFocus":"#1A0508","outline":"#501018","border":"#701828"},"background":{"image":{"asset":"kurumi-city","fit":"cover","dim":0.38}},"shape":{"cardRadius":10,"buttonRadius":12,"heroRadius":14},"style":{"gloss":0.4},"layout":{"hero":"framed","rail":"floating"},"logo":{"mark":{"size":[28,28],"paths":[{"d":"M4 6 L24 6 L24 10 L10 10 L10 14 L22 14 L22 18 L10 18 L10 22 L24 22 L24 26 L4 26 Z","fill":"accent"}]}},"surfaces":{"button":{"fill":{"type":"gradient","colors":["#F43F5E","#9F1239"],"angle":180},"stroke":{"width":1,"color":"#FB7185"}},"navActive":{"fill":{"type":"solid","color":"#18080C"},"glow":{"color":"#F43F5E","radius":14,"alpha":0.55}},"card":{"glow":{"color":"#E11D48","radius":12,"alpha":0.28}},"progress":{"fill":{"type":"gradient","colors":["#FB7185","#9F1239"],"angle":0}}},"assets":[{"id":"kurumi-city","path":"kurumi-city.webp","sha256":"035df6f3edabd307eb96e5cd7aa836b27cbdafca38119850c37f30c446b8ac89","bytes":117868}],"adjustable":{"colors.accent":{"swatches":["#F43F5E","#EAB308","#A78BFA","#22D3EE"]},"background":true}},{"id":"miku-ice","name":{"es":"Miku Hielo","en":"Miku Ice"},"colors":{"accent":"#67E8F9","onAccent":"#041418","background":"#040C14","surface":"#0A1824","surfaceHigh":"#122636","railPanel":"#061018","textPrimary":"#E8F9FF","textSecondary":"#7EB8C8","focus":"#A5F3FC","onFocus":"#041418","outline":"#1A4050","border":"#285868"},"background":{"image":{"asset":"miku-ice","fit":"cover","dim":0.4}},"shape":{"cardRadius":16,"buttonRadius":18,"heroRadius":20},"style":{"gloss":0.48},"layout":{"hero":"framed","rail":"floating"},"logo":{"mark":{"size":[28,28],"paths":[{"d":"M14 2 L18 10 L26 12 L18 14 L14 26 L10 14 L2 12 L10 10 Z","fill":"accent"}]}},"surfaces":{"button":{"fill":{"type":"gradient","colors":["#22D3EE","#0891B2"],"angle":165},"stroke":{"width":1,"color":"#A5F3FC"}},"navActive":{"fill":{"type":"solid","color":"#0C2030"},"glow":{"color":"#22D3EE","radius":12,"alpha":0.45}},"card":{"glow":{"color":"#FBBF24","radius":8,"alpha":0.15}},"progress":{"fill":{"type":"gradient","colors":["#A5F3FC","#0891B2"],"angle":0}}},"assets":[{"id":"miku-ice","path":"miku-ice.webp","sha256":"65e4b1e20ddd24c005d25b1b9d708b46bd292a6f0986d9440b29c43590afa71a","bytes":149354}],"adjustable":{"colors.accent":{"swatches":["#67E8F9","#FBBF24","#F472B6","#A78BFA"]},"background":true}},{"id":"kurumi-twin","name":{"es":"Kurumi Gemelas","en":"Kurumi Twin"},"colors":{"accent":"#F472B6","onAccent":"#1A0612","background":"#0A0610","surface":"#16101A","surfaceHigh":"#241828","railPanel":"#0E0A14","textPrimary":"#FFF0F7","textSecondary":"#C49BB0","focus":"#F9A8D4","onFocus":"#1A0612","outline":"#4A2040","border":"#6B2D58"},"background":{"image":{"asset":"kurumi-twin","fit":"cover","dim":0.4}},"shape":{"cardRadius":14,"buttonRadius":16,"heroRadius":18},"style":{"gloss":0.42},"layout":{"hero":"framed","rail":"floating"},"logo":{"mark":{"size":[28,28],"paths":[{"d":"M8 8 A6 6 0 1 1 7.9 8 Z","fill":"accent"},{"d":"M20 8 A6 6 0 1 1 19.9 8 Z","fill":"textPrimary"}]}},"surfaces":{"button":{"fill":{"type":"gradient","colors":["#EC4899","#BE185D"],"angle":160},"stroke":{"width":1,"color":"#F9A8D4"}},"navActive":{"fill":{"type":"solid","color":"#1C1020"},"glow":{"color":"#EC4899","radius":12,"alpha":0.48}},"card":{"glow":{"color":"#EAB308","radius":8,"alpha":0.18}},"progress":{"fill":{"type":"gradient","colors":["#F9A8D4","#BE185D"],"angle":0}}},"assets":[{"id":"kurumi-twin","path":"kurumi-twin.webp","sha256":"e616af24c18727994b48bbd57fc9ac08492c5c86d715f4f817c8843ca71383ec","bytes":109734}],"adjustable":{"colors.accent":{"swatches":["#F472B6","#EAB308","#E11D48","#A78BFA"]},"background":true}},{"id":"majikoi-night","name":{"es":"Majikoi Noche","en":"Majikoi Night"},"colors":{"accent":"#60A5FA","onAccent":"#041018","background":"#040810","surface":"#0A1220","surfaceHigh":"#141E30","railPanel":"#060C18","textPrimary":"#E8F2FF","textSecondary":"#8BA8C8","focus":"#93C5FD","onFocus":"#041018","outline":"#1A3050","border":"#284868"},"background":{"image":{"asset":"majikoi-night","fit":"cover","dim":0.36}},"shape":{"cardRadius":14,"buttonRadius":16,"heroRadius":18},"style":{"gloss":0.35},"layout":{"hero":"framed","rail":"floating"},"logo":{"mark":{"size":[28,28],"paths":[{"d":"M14 4 L24 24 L4 24 Z","fill":"accent"}]}},"surfaces":{"button":{"fill":{"type":"gradient","colors":["#3B82F6","#1D4ED8"],"angle":165},"stroke":{"width":1,"color":"#93C5FD"}},"navActive":{"fill":{"type":"solid","color":"#0C1828"},"glow":{"color":"#3B82F6","radius":12,"alpha":0.4}},"card":{"glow":{"color":"#F472B6","radius":8,"alpha":0.15}},"progress":{"fill":{"type":"gradient","colors":["#93C5FD","#1D4ED8"],"angle":0}}},"assets":[{"id":"majikoi-night","path":"majikoi-night.webp","sha256":"085fde8a362e06b905a28547306970d7614633bda2a7cf812f7462f2fda11290","bytes":58392}],"adjustable":{"colors.accent":{"swatches":["#60A5FA","#F472B6","#FBBF24","#A78BFA"]},"background":true}},{"id":"majikoi-ember","name":{"es":"Majikoi Ember","en":"Majikoi Ember"},"colors":{"accent":"#F97316","onAccent":"#1A0C04","background":"#0C0604","surface":"#18100A","surfaceHigh":"#28180E","railPanel":"#100A06","textPrimary":"#FFF4EC","textSecondary":"#C4A080","focus":"#FDBA74","onFocus":"#1A0C04","outline":"#4A2810","border":"#6B3A18"},"background":{"image":{"asset":"majikoi-ember","fit":"cover","dim":0.4}},"shape":{"cardRadius":12,"buttonRadius":14,"heroRadius":16},"style":{"gloss":0.48},"layout":{"hero":"framed","rail":"floating"},"logo":{"mark":{"size":[28,28],"paths":[{"d":"M8 24 L14 4 L20 24 L14 18 Z","fill":"accent"}]}},"surfaces":{"button":{"fill":{"type":"gradient","colors":["#F97316","#C2410C"],"angle":160},"stroke":{"width":1,"color":"#FDBA74"}},"navActive":{"fill":{"type":"solid","color":"#1C1008"},"glow":{"color":"#F97316","radius":14,"alpha":0.5}},"card":{"glow":{"color":"#EA580C","radius":10,"alpha":0.25}},"progress":{"fill":{"type":"gradient","colors":["#FDBA74","#C2410C"],"angle":0}}},"assets":[{"id":"majikoi-ember","path":"majikoi-ember.webp","sha256":"ac96303b7bc68f8b4f596530896b97a8cc92c0a51d62608d7746cbc936418061","bytes":70912}],"adjustable":{"colors.accent":{"swatches":["#F97316","#EAB308","#F472B6","#60A5FA"]},"background":true}},{"id":"majikoi-blade","name":{"es":"Majikoi Katana","en":"Majikoi Blade"},"colors":{"accent":"#4ADE80","onAccent":"#04140A","background":"#060A06","surface":"#0E1610","surfaceHigh":"#182418","railPanel":"#080E0A","textPrimary":"#ECFFF0","textSecondary":"#8AB894","focus":"#86EFAC","onFocus":"#04140A","outline":"#1A4028","border":"#285838"},"background":{"image":{"asset":"majikoi-blade","fit":"cover","dim":0.44}},"shape":{"cardRadius":14,"buttonRadius":14,"heroRadius":18},"style":{"gloss":0.32},"layout":{"hero":"framed","rail":"floating"},"logo":{"mark":{"size":[28,28],"paths":[{"d":"M6 22 L22 6 L24 8 L8 24 Z","fill":"accent"},{"d":"M18 6 L22 6 L22 10 Z","fill":"textPrimary"}]}},"surfaces":{"button":{"fill":{"type":"gradient","colors":["#22C55E","#15803D"],"angle":165},"stroke":{"width":1,"color":"#86EFAC"}},"navActive":{"fill":{"type":"solid","color":"#0C1A10"},"glow":{"color":"#22C55E","radius":12,"alpha":0.4}},"card":{"glow":{"color":"#16A34A","radius":8,"alpha":0.18}},"progress":{"fill":{"type":"gradient","colors":["#86EFAC","#15803D"],"angle":0}}},"assets":[{"id":"majikoi-blade","path":"majikoi-blade.webp","sha256":"942c452edd88268d0eddcfdf5e6db5b602a413c7da5657bd59e11b28328e6ba0","bytes":153890}],"adjustable":{"colors.accent":{"swatches":["#4ADE80","#60A5FA","#FBBF24","#F472B6"]},"background":true}}]}
+{
+  "id": "susejing-themes-dal",
+  "name": "Susejing DAL & Majikoi",
+  "version": "1.0.0",
+  "apiVersion": 26,
+  "entry": "plugin.js",
+  "description": "Temas Date A Live (Kurumi, Miku) y Majikoi con fondos y colores por espíritu.",
+  "author": "Susejing",
+  "homepage": "https://github.com/Susejing",
+  "hosts": [],
+  "categories": [
+    "themes"
+  ],
+  "appThemes": [
+    {
+      "id": "kurumi-gothic",
+      "name": {
+        "es": "Kurumi Gótica",
+        "en": "Kurumi Gothic"
+      },
+      "colors": {
+        "accent": "#E11D48",
+        "onAccent": "#1A0508",
+        "background": "#0A0406",
+        "surface": "#160A0E",
+        "surfaceHigh": "#241218",
+        "railPanel": "#0C0608",
+        "textPrimary": "#FFE8EC",
+        "textSecondary": "#C49AA0",
+        "focus": "#FB7185",
+        "onFocus": "#1A0508",
+        "outline": "#4A1520",
+        "border": "#6B1F30"
+      },
+      "background": {
+        "image": {
+          "asset": "kurumi-gothic",
+          "fit": "cover",
+          "dim": 0.4
+        }
+      },
+      "shape": {
+        "cardRadius": 14,
+        "buttonRadius": 16,
+        "heroRadius": 18
+      },
+      "style": {
+        "gloss": 0.45
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "logo": {
+        "mark": {
+          "size": [
+            28,
+            28
+          ],
+          "paths": [
+            {
+              "d": "M14 3 A11 11 0 1 1 13.9 3 Z",
+              "fill": "accent"
+            },
+            {
+              "d": "M14 10 L16 14 L20 14 L17 17 L18 21 L14 19 L10 21 L11 17 L8 14 L12 14 Z",
+              "fill": "onAccent"
+            }
+          ]
+        }
+      },
+      "surfaces": {
+        "button": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#E11D48",
+              "#9F1239"
+            ],
+            "angle": 165
+          },
+          "stroke": {
+            "width": 1,
+            "color": "#FB7185"
+          }
+        },
+        "navActive": {
+          "fill": {
+            "type": "solid",
+            "color": "#1C0A10"
+          },
+          "glow": {
+            "color": "#E11D48",
+            "radius": 14,
+            "alpha": 0.5
+          }
+        },
+        "card": {
+          "glow": {
+            "color": "#BE123C",
+            "radius": 10,
+            "alpha": 0.25
+          }
+        },
+        "progress": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#FB7185",
+              "#9F1239"
+            ],
+            "angle": 0
+          }
+        }
+      },
+      "assets": [
+        {
+          "id": "kurumi-gothic",
+          "path": "kurumi-gothic.webp",
+          "sha256": "1ff63c9abbbcac0a4c22bb1241d0ecc8837ca22b39902f078f8b0f60ff711746",
+          "bytes": 120046
+        }
+      ],
+      "adjustable": {
+        "colors.accent": {
+          "swatches": [
+            "#E11D48",
+            "#EAB308",
+            "#A78BFA",
+            "#F472B6"
+          ]
+        },
+        "background": true
+      }
+    },
+    {
+      "id": "kurumi-clocks",
+      "name": {
+        "es": "Kurumi Relojes",
+        "en": "Kurumi Clocks"
+      },
+      "colors": {
+        "accent": "#EAB308",
+        "onAccent": "#1A1400",
+        "background": "#0A0604",
+        "surface": "#16100C",
+        "surfaceHigh": "#241810",
+        "railPanel": "#0C0806",
+        "textPrimary": "#FFF8E8",
+        "textSecondary": "#C4B08A",
+        "focus": "#FDE047",
+        "onFocus": "#1A1400",
+        "outline": "#4A3010",
+        "border": "#6B4518"
+      },
+      "background": {
+        "image": {
+          "asset": "kurumi-clocks",
+          "fit": "cover",
+          "dim": 0.42
+        }
+      },
+      "shape": {
+        "cardRadius": 12,
+        "buttonRadius": 14,
+        "heroRadius": 16
+      },
+      "style": {
+        "gloss": 0.5
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "logo": {
+        "mark": {
+          "size": [
+            28,
+            28
+          ],
+          "paths": [
+            {
+              "d": "M14 2 A12 12 0 1 1 13.9 2 Z",
+              "fill": "accent"
+            },
+            {
+              "d": "M14 6 L15 14 L22 14 L14 22 L13 14 L6 14 Z",
+              "fill": "onAccent"
+            }
+          ]
+        }
+      },
+      "surfaces": {
+        "button": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#EAB308",
+              "#B45309"
+            ],
+            "angle": 160
+          },
+          "stroke": {
+            "width": 1,
+            "color": "#FDE047"
+          }
+        },
+        "navActive": {
+          "fill": {
+            "type": "solid",
+            "color": "#1C1408"
+          },
+          "glow": {
+            "color": "#EAB308",
+            "radius": 12,
+            "alpha": 0.45
+          }
+        },
+        "card": {
+          "glow": {
+            "color": "#DC2626",
+            "radius": 10,
+            "alpha": 0.2
+          }
+        },
+        "progress": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#FDE047",
+              "#B45309"
+            ],
+            "angle": 0
+          }
+        }
+      },
+      "assets": [
+        {
+          "id": "kurumi-clocks",
+          "path": "kurumi-clocks.webp",
+          "sha256": "b5ecd8e188bcfee47367ca3d82a6b129f55cd3fbf50e9b4bff4d3058160e529b",
+          "bytes": 227656
+        }
+      ],
+      "adjustable": {
+        "colors.accent": {
+          "swatches": [
+            "#EAB308",
+            "#E11D48",
+            "#F472B6",
+            "#A78BFA"
+          ]
+        },
+        "background": true
+      }
+    },
+    {
+      "id": "kurumi-city",
+      "name": {
+        "es": "Kurumi Ciudad Roja",
+        "en": "Kurumi Red City"
+      },
+      "colors": {
+        "accent": "#F43F5E",
+        "onAccent": "#1A0508",
+        "background": "#080204",
+        "surface": "#14080A",
+        "surfaceHigh": "#201014",
+        "railPanel": "#0A0406",
+        "textPrimary": "#FFE4E8",
+        "textSecondary": "#C49098",
+        "focus": "#FB7185",
+        "onFocus": "#1A0508",
+        "outline": "#501018",
+        "border": "#701828"
+      },
+      "background": {
+        "image": {
+          "asset": "kurumi-city",
+          "fit": "cover",
+          "dim": 0.38
+        }
+      },
+      "shape": {
+        "cardRadius": 10,
+        "buttonRadius": 12,
+        "heroRadius": 14
+      },
+      "style": {
+        "gloss": 0.4
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "logo": {
+        "mark": {
+          "size": [
+            28,
+            28
+          ],
+          "paths": [
+            {
+              "d": "M4 6 L24 6 L24 10 L10 10 L10 14 L22 14 L22 18 L10 18 L10 22 L24 22 L24 26 L4 26 Z",
+              "fill": "accent"
+            }
+          ]
+        }
+      },
+      "surfaces": {
+        "button": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#F43F5E",
+              "#9F1239"
+            ],
+            "angle": 180
+          },
+          "stroke": {
+            "width": 1,
+            "color": "#FB7185"
+          }
+        },
+        "navActive": {
+          "fill": {
+            "type": "solid",
+            "color": "#18080C"
+          },
+          "glow": {
+            "color": "#F43F5E",
+            "radius": 14,
+            "alpha": 0.55
+          }
+        },
+        "card": {
+          "glow": {
+            "color": "#E11D48",
+            "radius": 12,
+            "alpha": 0.28
+          }
+        },
+        "progress": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#FB7185",
+              "#9F1239"
+            ],
+            "angle": 0
+          }
+        }
+      },
+      "assets": [
+        {
+          "id": "kurumi-city",
+          "path": "kurumi-city.webp",
+          "sha256": "035df6f3edabd307eb96e5cd7aa836b27cbdafca38119850c37f30c446b8ac89",
+          "bytes": 117868
+        }
+      ],
+      "adjustable": {
+        "colors.accent": {
+          "swatches": [
+            "#F43F5E",
+            "#EAB308",
+            "#A78BFA",
+            "#22D3EE"
+          ]
+        },
+        "background": true
+      }
+    },
+    {
+      "id": "miku-ice",
+      "name": {
+        "es": "Miku Hielo",
+        "en": "Miku Ice"
+      },
+      "colors": {
+        "accent": "#67E8F9",
+        "onAccent": "#041418",
+        "background": "#040C14",
+        "surface": "#0A1824",
+        "surfaceHigh": "#122636",
+        "railPanel": "#061018",
+        "textPrimary": "#E8F9FF",
+        "textSecondary": "#7EB8C8",
+        "focus": "#A5F3FC",
+        "onFocus": "#041418",
+        "outline": "#1A4050",
+        "border": "#285868"
+      },
+      "background": {
+        "image": {
+          "asset": "miku-ice",
+          "fit": "cover",
+          "dim": 0.4
+        }
+      },
+      "shape": {
+        "cardRadius": 16,
+        "buttonRadius": 18,
+        "heroRadius": 20
+      },
+      "style": {
+        "gloss": 0.48
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "logo": {
+        "mark": {
+          "size": [
+            28,
+            28
+          ],
+          "paths": [
+            {
+              "d": "M14 2 L18 10 L26 12 L18 14 L14 26 L10 14 L2 12 L10 10 Z",
+              "fill": "accent"
+            }
+          ]
+        }
+      },
+      "surfaces": {
+        "button": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#22D3EE",
+              "#0891B2"
+            ],
+            "angle": 165
+          },
+          "stroke": {
+            "width": 1,
+            "color": "#A5F3FC"
+          }
+        },
+        "navActive": {
+          "fill": {
+            "type": "solid",
+            "color": "#0C2030"
+          },
+          "glow": {
+            "color": "#22D3EE",
+            "radius": 12,
+            "alpha": 0.45
+          }
+        },
+        "card": {
+          "glow": {
+            "color": "#FBBF24",
+            "radius": 8,
+            "alpha": 0.15
+          }
+        },
+        "progress": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#A5F3FC",
+              "#0891B2"
+            ],
+            "angle": 0
+          }
+        }
+      },
+      "assets": [
+        {
+          "id": "miku-ice",
+          "path": "miku-ice.webp",
+          "sha256": "65e4b1e20ddd24c005d25b1b9d708b46bd292a6f0986d9440b29c43590afa71a",
+          "bytes": 149354
+        }
+      ],
+      "adjustable": {
+        "colors.accent": {
+          "swatches": [
+            "#67E8F9",
+            "#FBBF24",
+            "#F472B6",
+            "#A78BFA"
+          ]
+        },
+        "background": true
+      }
+    },
+    {
+      "id": "kurumi-twin",
+      "name": {
+        "es": "Kurumi Gemelas",
+        "en": "Kurumi Twin"
+      },
+      "colors": {
+        "accent": "#F472B6",
+        "onAccent": "#1A0612",
+        "background": "#0A0610",
+        "surface": "#16101A",
+        "surfaceHigh": "#241828",
+        "railPanel": "#0E0A14",
+        "textPrimary": "#FFF0F7",
+        "textSecondary": "#C49BB0",
+        "focus": "#F9A8D4",
+        "onFocus": "#1A0612",
+        "outline": "#4A2040",
+        "border": "#6B2D58"
+      },
+      "background": {
+        "image": {
+          "asset": "kurumi-twin",
+          "fit": "cover",
+          "dim": 0.4
+        }
+      },
+      "shape": {
+        "cardRadius": 14,
+        "buttonRadius": 16,
+        "heroRadius": 18
+      },
+      "style": {
+        "gloss": 0.42
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "logo": {
+        "mark": {
+          "size": [
+            28,
+            28
+          ],
+          "paths": [
+            {
+              "d": "M8 8 A6 6 0 1 1 7.9 8 Z",
+              "fill": "accent"
+            },
+            {
+              "d": "M20 8 A6 6 0 1 1 19.9 8 Z",
+              "fill": "textPrimary"
+            }
+          ]
+        }
+      },
+      "surfaces": {
+        "button": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#EC4899",
+              "#BE185D"
+            ],
+            "angle": 160
+          },
+          "stroke": {
+            "width": 1,
+            "color": "#F9A8D4"
+          }
+        },
+        "navActive": {
+          "fill": {
+            "type": "solid",
+            "color": "#1C1020"
+          },
+          "glow": {
+            "color": "#EC4899",
+            "radius": 12,
+            "alpha": 0.48
+          }
+        },
+        "card": {
+          "glow": {
+            "color": "#EAB308",
+            "radius": 8,
+            "alpha": 0.18
+          }
+        },
+        "progress": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#F9A8D4",
+              "#BE185D"
+            ],
+            "angle": 0
+          }
+        }
+      },
+      "assets": [
+        {
+          "id": "kurumi-twin",
+          "path": "kurumi-twin.webp",
+          "sha256": "e616af24c18727994b48bbd57fc9ac08492c5c86d715f4f817c8843ca71383ec",
+          "bytes": 109734
+        }
+      ],
+      "adjustable": {
+        "colors.accent": {
+          "swatches": [
+            "#F472B6",
+            "#EAB308",
+            "#E11D48",
+            "#A78BFA"
+          ]
+        },
+        "background": true
+      }
+    },
+    {
+      "id": "majikoi-night",
+      "name": {
+        "es": "Majikoi Noche",
+        "en": "Majikoi Night"
+      },
+      "colors": {
+        "accent": "#60A5FA",
+        "onAccent": "#041018",
+        "background": "#040810",
+        "surface": "#0A1220",
+        "surfaceHigh": "#141E30",
+        "railPanel": "#060C18",
+        "textPrimary": "#E8F2FF",
+        "textSecondary": "#8BA8C8",
+        "focus": "#93C5FD",
+        "onFocus": "#041018",
+        "outline": "#1A3050",
+        "border": "#284868"
+      },
+      "background": {
+        "image": {
+          "asset": "majikoi-night",
+          "fit": "cover",
+          "dim": 0.36
+        }
+      },
+      "shape": {
+        "cardRadius": 14,
+        "buttonRadius": 16,
+        "heroRadius": 18
+      },
+      "style": {
+        "gloss": 0.35
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "logo": {
+        "mark": {
+          "size": [
+            28,
+            28
+          ],
+          "paths": [
+            {
+              "d": "M14 4 L24 24 L4 24 Z",
+              "fill": "accent"
+            }
+          ]
+        }
+      },
+      "surfaces": {
+        "button": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#3B82F6",
+              "#1D4ED8"
+            ],
+            "angle": 165
+          },
+          "stroke": {
+            "width": 1,
+            "color": "#93C5FD"
+          }
+        },
+        "navActive": {
+          "fill": {
+            "type": "solid",
+            "color": "#0C1828"
+          },
+          "glow": {
+            "color": "#3B82F6",
+            "radius": 12,
+            "alpha": 0.4
+          }
+        },
+        "card": {
+          "glow": {
+            "color": "#F472B6",
+            "radius": 8,
+            "alpha": 0.15
+          }
+        },
+        "progress": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#93C5FD",
+              "#1D4ED8"
+            ],
+            "angle": 0
+          }
+        }
+      },
+      "assets": [
+        {
+          "id": "majikoi-night",
+          "path": "majikoi-night.webp",
+          "sha256": "085fde8a362e06b905a28547306970d7614633bda2a7cf812f7462f2fda11290",
+          "bytes": 58392
+        }
+      ],
+      "adjustable": {
+        "colors.accent": {
+          "swatches": [
+            "#60A5FA",
+            "#F472B6",
+            "#FBBF24",
+            "#A78BFA"
+          ]
+        },
+        "background": true
+      }
+    },
+    {
+      "id": "majikoi-ember",
+      "name": {
+        "es": "Majikoi Ember",
+        "en": "Majikoi Ember"
+      },
+      "colors": {
+        "accent": "#F97316",
+        "onAccent": "#1A0C04",
+        "background": "#0C0604",
+        "surface": "#18100A",
+        "surfaceHigh": "#28180E",
+        "railPanel": "#100A06",
+        "textPrimary": "#FFF4EC",
+        "textSecondary": "#C4A080",
+        "focus": "#FDBA74",
+        "onFocus": "#1A0C04",
+        "outline": "#4A2810",
+        "border": "#6B3A18"
+      },
+      "background": {
+        "image": {
+          "asset": "majikoi-ember",
+          "fit": "cover",
+          "dim": 0.4
+        }
+      },
+      "shape": {
+        "cardRadius": 12,
+        "buttonRadius": 14,
+        "heroRadius": 16
+      },
+      "style": {
+        "gloss": 0.48
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "logo": {
+        "mark": {
+          "size": [
+            28,
+            28
+          ],
+          "paths": [
+            {
+              "d": "M8 24 L14 4 L20 24 L14 18 Z",
+              "fill": "accent"
+            }
+          ]
+        }
+      },
+      "surfaces": {
+        "button": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#F97316",
+              "#C2410C"
+            ],
+            "angle": 160
+          },
+          "stroke": {
+            "width": 1,
+            "color": "#FDBA74"
+          }
+        },
+        "navActive": {
+          "fill": {
+            "type": "solid",
+            "color": "#1C1008"
+          },
+          "glow": {
+            "color": "#F97316",
+            "radius": 14,
+            "alpha": 0.5
+          }
+        },
+        "card": {
+          "glow": {
+            "color": "#EA580C",
+            "radius": 10,
+            "alpha": 0.25
+          }
+        },
+        "progress": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#FDBA74",
+              "#C2410C"
+            ],
+            "angle": 0
+          }
+        }
+      },
+      "assets": [
+        {
+          "id": "majikoi-ember",
+          "path": "majikoi-ember.webp",
+          "sha256": "ac96303b7bc68f8b4f596530896b97a8cc92c0a51d62608d7746cbc936418061",
+          "bytes": 70912
+        }
+      ],
+      "adjustable": {
+        "colors.accent": {
+          "swatches": [
+            "#F97316",
+            "#EAB308",
+            "#F472B6",
+            "#60A5FA"
+          ]
+        },
+        "background": true
+      }
+    },
+    {
+      "id": "majikoi-blade",
+      "name": {
+        "es": "Majikoi Katana",
+        "en": "Majikoi Blade"
+      },
+      "colors": {
+        "accent": "#4ADE80",
+        "onAccent": "#04140A",
+        "background": "#060A06",
+        "surface": "#0E1610",
+        "surfaceHigh": "#182418",
+        "railPanel": "#080E0A",
+        "textPrimary": "#ECFFF0",
+        "textSecondary": "#8AB894",
+        "focus": "#86EFAC",
+        "onFocus": "#04140A",
+        "outline": "#1A4028",
+        "border": "#285838"
+      },
+      "background": {
+        "image": {
+          "asset": "majikoi-blade",
+          "fit": "cover",
+          "dim": 0.44
+        }
+      },
+      "shape": {
+        "cardRadius": 14,
+        "buttonRadius": 14,
+        "heroRadius": 18
+      },
+      "style": {
+        "gloss": 0.32
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "logo": {
+        "mark": {
+          "size": [
+            28,
+            28
+          ],
+          "paths": [
+            {
+              "d": "M6 22 L22 6 L24 8 L8 24 Z",
+              "fill": "accent"
+            },
+            {
+              "d": "M18 6 L22 6 L22 10 Z",
+              "fill": "textPrimary"
+            }
+          ]
+        }
+      },
+      "surfaces": {
+        "button": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#22C55E",
+              "#15803D"
+            ],
+            "angle": 165
+          },
+          "stroke": {
+            "width": 1,
+            "color": "#86EFAC"
+          }
+        },
+        "navActive": {
+          "fill": {
+            "type": "solid",
+            "color": "#0C1A10"
+          },
+          "glow": {
+            "color": "#22C55E",
+            "radius": 12,
+            "alpha": 0.4
+          }
+        },
+        "card": {
+          "glow": {
+            "color": "#16A34A",
+            "radius": 8,
+            "alpha": 0.18
+          }
+        },
+        "progress": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#86EFAC",
+              "#15803D"
+            ],
+            "angle": 0
+          }
+        }
+      },
+      "assets": [
+        {
+          "id": "majikoi-blade",
+          "path": "majikoi-blade.webp",
+          "sha256": "942c452edd88268d0eddcfdf5e6db5b602a413c7da5657bd59e11b28328e6ba0",
+          "bytes": 153890
+        }
+      ],
+      "adjustable": {
+        "colors.accent": {
+          "swatches": [
+            "#4ADE80",
+            "#60A5FA",
+            "#FBBF24",
+            "#F472B6"
+          ]
+        },
+        "background": true
+      }
+    }
+  ]
+}
