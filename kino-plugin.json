@@ -1,13 +1,15 @@
 {
   "id": "susejing-themes-dal",
   "name": "Susejing DAL Majikoi",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "apiVersion": 26,
   "entry": "plugin.js",
   "description": "Temas Date A Live (Kurumi, Miku) y Majikoi con fondos y colores por espiritu.",
   "author": "Susejing",
   "homepage": "https://github.com/Susejing/Susejing-Themes-DAL",
-  "hosts": [],
+  "hosts": [
+    "raw.githubusercontent.com"
+  ],
   "categories": [
     "themes"
   ],
